@@ -88,3 +88,7 @@ init {
 
 ## Examples
 There is a [sample project link](https://github.com/kochetkov-ma/pump-samples/tree/master/koproc-sample) using koproc
+
+---
+
+More from the author: [BrewPage](https://brewpage.app) — free instant hosting for HTML, Markdown and files · [Yasna](https://yasna.bot) — personal AI assistant for work and family in Telegram and MAX
